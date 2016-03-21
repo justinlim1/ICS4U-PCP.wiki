@@ -13,15 +13,15 @@ What programming languages do you for see learning and/or applying?  Although yo
 
 ## Technology
 Indicate what technology you plan to explore/use:
- * hardware (mobile devices, input controllers)
- * IDE
- * Aspects of Version Control(git/github)
+- unity
 
 ## Benefits
 How will you benefit from this project?
 
 ## Forseeable Challenges
 Indicate any challanges you forsee going into the project
+- learning a new language(c#)
+- learning how to use unity
 
 ## High-Level Learning & Action Outline
 As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.  For example, if you were to work towards creating an iOS application, an outline could look like this:
