@@ -1,4 +1,5 @@
 # Initial Project Statement
+Evan Vance & Justin Lim - 2 person group
 
 ## Objective
 The goal of this project is to create a mobile game using Unity and C#.
