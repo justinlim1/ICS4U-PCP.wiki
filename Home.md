@@ -1,11 +1,10 @@
 # Initial Project Statement
 
 ## Objective
-State the goal of this project.  What will you be creating?
 The goal of this project is to create a pc game using unity and c#.
 
 ## Motivations
-What are your motivations for your objective?  Why do you wish to create what you have stated.
+Game development has always been an interest and unity seemed like the perfect place to start. Unity has been gaining popularity, and many game developers are using it. 
 
 ## Languages
 What programming languages do you for see learning and/or applying?  Although you are in the initial stages, be as specific as possible:
@@ -26,12 +25,13 @@ How will you benefit from this project?
 Indicate any challenges you forsee going into the project
 - learning a new language(c#)
 - learning how to use unity
+- adapting to a new programming environment
 
 ## High-Level Learning & Action Outline
 As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.  For example, if you were to work towards creating an iOS application, an outline could look like this:
- * Brainstorm application functionality - 1 Week
- * Learn c# - 4 Weeks
- * Development - 6 Weeks
- * Testing & Fixing - 1 Week
- * Documentation - 1 Week
+- Brainstorm application functionality - 1 Week
+- Learn c# - 4 Weeks
+- Development - 6 Weeks
+- Testing & Fixing - 1 Week
+- Documentation - 1 Week
 
