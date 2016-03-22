@@ -23,7 +23,7 @@ How will you benefit from this project?
 
 ## Foreseeable Challenges
 Indicate any challenges you foresee going into the project
-- Learning a new language(C#)
+- Learning a new language (C#)
 - Learning how to use unity
 - Adapting to a new programming environment
 
